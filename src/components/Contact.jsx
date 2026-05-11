@@ -26,13 +26,13 @@ export default function Contact() {
               <p className="text-primary text-sm font-semibold uppercase tracking-wider">Senior Property Consultant</p>
             </div>
             <div className="space-y-6 mb-8">
-              <a href="tel:+919462613693" className="flex items-center gap-5 group">
+              <a href="tel:+919462613695" className="flex items-center gap-5 group">
                 <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors shrink-0">
                   <HiPhone className="text-xl text-primary" />
                 </div>
                 <div>
                   <p className="text-xs text-silver/40 uppercase tracking-wider mb-1">Phone</p>
-                  <p className="text-white font-medium">+91 94626 13693</p>
+                  <p className="text-white font-medium">+91 94626 13695</p>
                 </div>
               </a>
               <a href="mailto:dream.home.builder4@gmail.com" className="flex items-center gap-5 group">
@@ -54,7 +54,7 @@ export default function Contact() {
                 </div>
               </div>
             </div>
-            <a href="https://wa.me/919462613693?text=Hi, I'm interested in your properties." target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/919462613695?text=Hi, I'm interested in your properties." target="_blank" rel="noopener noreferrer">
               <motion.button whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.98 }}
                 className="w-full py-4 rounded-2xl bg-green-600/20 border border-green-500/20 text-green-400 font-semibold text-lg flex items-center justify-center gap-3 hover:bg-green-600/30 transition-all cursor-pointer">
                 <BsWhatsapp className="text-xl" /> Chat on WhatsApp
